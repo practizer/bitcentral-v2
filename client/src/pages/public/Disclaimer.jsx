@@ -33,7 +33,7 @@ export default function Disclaimer() {
             1. Independent Student Platform Status
           </h2>
           <p className="mt-3 text-sm font-semibold leading-relaxed text-zinc-600 dark:text-zinc-300">
-            BIT Central (bitcentral.bitsathy.in) is an <strong>independent student platform</strong> created and maintained by <strong>{developerProfile.name}</strong> for the Bannari Amman Institute of Technology (BIT Sathy) student community. 
+            BIT Central (bitsathy.in) is an <strong>independent student platform</strong> created and maintained by <strong>{developerProfile.name}</strong> for the Bannari Amman Institute of Technology (BIT Sathy) student community. 
           </p>
           <p className="mt-3 text-sm font-semibold leading-relaxed text-zinc-600 dark:text-zinc-300">
             BIT Central is <strong>NOT</strong> an official website of Bannari Amman Institute of Technology, nor is it officially operated by or affiliated with the college administration or the Office of the Controller of Examinations (COE).

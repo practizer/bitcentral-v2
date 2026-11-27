@@ -1,4 +1,4 @@
-export const SITE_URL = (import.meta.env.VITE_SITE_URL || "https://bitcentral.bitsathy.in").replace(/\/$/, "");
+export const SITE_URL = (import.meta.env.VITE_SITE_URL || "https://bitsathy.in").replace(/\/$/, "");
 
 export const SEO_DEFAULTS = {
   siteName: "BIT Central",

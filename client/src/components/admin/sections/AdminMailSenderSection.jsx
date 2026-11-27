@@ -145,7 +145,7 @@ Key Updates:
 • Enhanced Question Bank & Answer Key repositories
 • Faster dashboard loading and improved profile tracking
 
-Visit the portal to explore the updates: https://bitcentral.bitsathy.in
+Visit the portal to explore the updates: https://bitsathy.in
 
 Best regards,
 BIT Central Team

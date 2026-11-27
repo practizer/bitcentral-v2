@@ -47,7 +47,7 @@ export function deleteCookie(name) {
     document.cookie = `${name}=; path=/; domain=${window.location.hostname}; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; SameSite=Lax${secureFlag}`;
     if (window.location.hostname.includes("bitsathy.in")) {
       document.cookie = `${name}=; path=/; domain=.bitsathy.in; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; SameSite=Lax${secureFlag}`;
-      document.cookie = `${name}=; path=/; domain=bitcentral.bitsathy.in; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; SameSite=Lax${secureFlag}`;
+      document.cookie = `${name}=; path=/; domain=bitsathy.in; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; SameSite=Lax${secureFlag}`;
     }
   }
 }

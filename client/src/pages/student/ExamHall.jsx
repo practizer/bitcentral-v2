@@ -121,7 +121,7 @@ async function generatePDF(registerNo, sessions) {
       doc.setFont("helvetica", "bold"); doc.setFontSize(8); T([120, 190, 255]);
       doc.text("bitcentral", PW - MR, 12, { align: "right" });
       doc.setFont("helvetica", "normal"); doc.setFontSize(6); T(MT);
-      doc.text("bitcentral.bitsathy.in", PW - MR, 18, { align: "right" });
+      doc.text("bitsathy.in", PW - MR, 18, { align: "right" });
 
       F(OF); R(0, 36, PW, 18);
       D(BD); doc.setLineWidth(0.3); L(0, 54, PW, 54);
@@ -163,7 +163,7 @@ async function generatePDF(registerNo, sessions) {
         doc.setFont("helvetica", "bold"); doc.setFontSize(6.5); T(W);
         doc.text("BIT Sathy — Semester Examinations", ML, PH - 4);
         doc.setFont("helvetica", "normal"); doc.setFontSize(6); T([140, 185, 255]);
-        doc.text("bitcentral.bitsathy.in", ML, PH - 0.8);
+        doc.text("bitsathy.in", ML, PH - 0.8);
         doc.setFont("helvetica", "normal"); doc.setFontSize(6); T([180, 210, 255]);
         doc.text("Created by Jaison David M", PW / 2, PH - 4, { align: "center" });
         doc.setFont("helvetica", "normal"); doc.setFontSize(5.5); T([100, 170, 255]);

@@ -151,4 +151,4 @@ Disallow: /support-dev
 Disallow: /payment-success
 Disallow: /*?
 
-Sitemap: https://bitcentral.bitsathy.in/sitemap.xml
+Sitemap: https://bitsathy.in/sitemap.xml
